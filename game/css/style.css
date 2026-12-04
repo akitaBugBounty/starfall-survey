@@ -1,0 +1,56 @@
+/* Starfall Survey: page chrome around the canvas. The game itself
+   is drawn on the canvas; this file only centers it on a dark
+   space background and keeps the help line readable. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #04060f;
+  color: #eaf0ff;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#stage {
+  position: relative;
+  width: 1280px;
+  height: 800px;
+  margin: 0 auto;
+  background: #070b1a;
+}
+
+#game {
+  display: block;
+  width: 1280px;
+  height: 800px;
+  cursor: crosshair;
+  outline: none;
+}
+
+#help {
+  position: absolute;
+  right: 12px;
+  bottom: 6px;
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #c3d0f2;
+  background: rgba(4, 6, 15, 0.72);
+  padding: 3px 8px;
+  border-radius: 6px;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+#status {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
